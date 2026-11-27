@@ -2,8 +2,8 @@ import React from 'react';
 import OpenInApp from '../../../views/OpenInApp/OpenInApp';
 
 export const metadata = {
-  title: 'Open in SAHAYY',
-  description: 'Open this story in the SAHAYY app.',
+  title: 'Open in ZAHAYY',
+  description: 'Open this story in the ZAHAYY app.',
 };
 
 export function generateStaticParams() {

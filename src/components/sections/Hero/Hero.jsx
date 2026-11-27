@@ -15,7 +15,7 @@ export function Hero() {
             <span className={styles.gradient}>made accessible.</span>
           </h1>
           <p className={styles.heroCopy}>
-            SAHAY bridges the gap between citizens and the government — bringing
+            ZAHAYY bridges the gap between citizens and the government — bringing
             you authentic updates, AI-generated summaries, and guidance to help
             you find the right authority when you need help.
           </p>

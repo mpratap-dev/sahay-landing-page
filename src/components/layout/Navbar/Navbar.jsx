@@ -22,8 +22,8 @@ export function Navbar() {
     <header className={styles.navShell}>
       <div className="wrap">
         <nav className={styles.nav} aria-label="Main navigation">
-          <Link className={styles.brand} href="/" aria-label="SAHAYY home" onClick={closeMenu}>
-            <img src={logoImg?.src || logoImg} alt="SAHAYY logo" width="155" height="42" />
+          <Link className={styles.brand} href="/" aria-label="ZAHAYY home" onClick={closeMenu}>
+            <img src={logoImg?.src || logoImg} alt="ZAHAYY logo" width="155" height="42" />
           </Link>
 
           <div
@@ -38,7 +38,7 @@ export function Navbar() {
           </div>
 
           <div className={styles.navActions}>
-            <Link href="https://play.google.com/store/apps/details?id=com.shaw.sahayy" target="_blank" aria-label="SAHAYY play store">
+            <Link href="https://play.google.com/store/apps/details?id=com.shaw.sahayy" target="_blank" aria-label="ZAHAYY play store">
               <Button
                 variant="secondary"
                 className={styles.desktopBtn}

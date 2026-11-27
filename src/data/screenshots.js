@@ -8,7 +8,7 @@ export const SCREENSHOTS = [
   {
     id: 'sports',
     image: sportsImg.src || sportsImg,
-    alt: 'Real SAHAYY screen showing a sports news brief and topic filters',
+    alt: 'Real ZAHAYY screen showing a sports news brief and topic filters',
     title: 'Follow what you love',
     subtitle: 'Cricket, sports updates, and the moments that matter.',
     label: 'Sports & updates',
@@ -17,7 +17,7 @@ export const SCREENSHOTS = [
   {
     id: 'ai',
     image: gptImg.src || gptImg,
-    alt: 'Real SAHAYY screen showing frontier AI research news about OpenAI and Anthropic models',
+    alt: 'Real ZAHAYY screen showing frontier AI research news about OpenAI and Anthropic models',
     title: 'Frontier AI & tech',
     subtitle: 'Breakthrough research and technological shifts, unpacked.',
     label: 'AI & technology',
@@ -26,7 +26,7 @@ export const SCREENSHOTS = [
   {
     id: 'delhi',
     image: delhiImg.src || delhiImg,
-    alt: 'Real SAHAYY screen showing Delhi city news and metro updates',
+    alt: 'Real ZAHAYY screen showing Delhi city news and metro updates',
     title: 'Keep an eye on your city',
     subtitle: 'Local reports and city headlines alongside national news.',
     label: 'Local news, in context',
@@ -35,7 +35,7 @@ export const SCREENSHOTS = [
   {
     id: 'science',
     image: scienceImg.src || scienceImg,
-    alt: 'Real SAHAYY screen showing government science policy and research draft rules',
+    alt: 'Real ZAHAYY screen showing government science policy and research draft rules',
     title: 'Science & regulation',
     subtitle: 'Key research rules and policy developments, simplified.',
     label: 'Science & policy',
@@ -44,7 +44,7 @@ export const SCREENSHOTS = [
   {
     id: 'startups',
     image: startupImg.src || startupImg,
-    alt: 'Real SAHAYY screen showing deep-tech startup news on fusion energy development',
+    alt: 'Real ZAHAYY screen showing deep-tech startup news on fusion energy development',
     title: 'Startups & deep tech',
     subtitle: 'Venture funding, breakthrough hardware, and founder stories.',
     label: 'Startups & innovation',

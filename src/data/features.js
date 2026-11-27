@@ -15,6 +15,6 @@ export const FEATURES = [
     icon: '◌',
     title: 'Find the right authority',
     description:
-      'Not sure who to contact about a civic issue? SAHAY helps you identify the responsible government department and find the appropriate grievance channel.',
+      'Not sure who to contact about a civic issue? ZAHAYY helps you identify the responsible government department and find the appropriate grievance channel.',
   },
 ];

@@ -8,8 +8,8 @@ export function Footer() {
   return (
     <footer className={styles.footer}>
       <div className={`wrap ${styles.footerRow}`}>
-        <Link className={styles.footerBrand} href="/" aria-label="SAHAYY home">
-          <img src={logoImg?.src || logoImg} alt="SAHAYY logo" width="105" height="28" />
+        <Link className={styles.footerBrand} href="/" aria-label="ZAHAYY home">
+          <img src={logoImg?.src || logoImg} alt="ZAHAYY logo" width="105" height="28" />
         </Link>
         <div className={styles.tagline}>
           Personalised news, with a longer-term civic vision.

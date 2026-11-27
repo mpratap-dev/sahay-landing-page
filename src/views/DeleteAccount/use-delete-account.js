@@ -139,7 +139,7 @@ export function useDeleteAccount() {
       event.preventDefault();
       const trimmed = email.trim();
       if (trimmed.length === 0) {
-        setError('Enter the Google email on your SAHAYY account.');
+        setError('Enter the Google email on your ZAHAYY account.');
         return;
       }
       void requestCode(trimmed, { isResend: false });

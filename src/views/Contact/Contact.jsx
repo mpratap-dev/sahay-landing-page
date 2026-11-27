@@ -9,7 +9,7 @@ const ENTITY = {
   NAME: 'Mahesh Pratap',
   DESIGNATION: 'Developer & Founder',
   ORGANIZATION: 'SHAW Technologies',
-  APP: 'SAHAYY – Smart Access & Holistic Assistance for You',
+  APP: 'ZAHAYY – Smart Access & Holistic Assistance for You',
   LOCATION: 'New Delhi, Delhi, India',
   ENTITY_EMAIL: 'mahesh.pratap@sahayy.in',
   SUPPORT_EMAIL: 'support@sahayy.in',
@@ -46,7 +46,7 @@ const CONTACT_SECTIONS = [
       },
     ],
     cta: {
-      href: `mailto:${ENTITY.ENTITY_EMAIL}?subject=SAHAYY%20Developer%20Inquiry`,
+      href: `mailto:${ENTITY.ENTITY_EMAIL}?subject=ZAHAYY%20Developer%20Inquiry`,
       label: 'Email Legal Entity',
     },
   },
@@ -60,7 +60,7 @@ const CONTACT_SECTIONS = [
     badge: 'App Support',
     title: 'General Support & Feedback',
     description:
-      'For app bugs, account questions, feature requests, or general feedback about the SAHAYY platform.',
+      'For app bugs, account questions, feature requests, or general feedback about the ZAHAYY platform.',
     fields: [
       {
         label: 'Support Email',
@@ -71,7 +71,7 @@ const CONTACT_SECTIONS = [
       { label: 'Response Time', value: ENTITY.ACKNOWLEDGMENT_SLA },
     ],
     cta: {
-      href: `mailto:${ENTITY.SUPPORT_EMAIL}?subject=SAHAYY%20Support%20Request`,
+      href: `mailto:${ENTITY.SUPPORT_EMAIL}?subject=ZAHAYY%20Support%20Request`,
       label: 'Email Support',
     },
   },
@@ -97,7 +97,7 @@ const CONTACT_SECTIONS = [
       { label: 'Resolution SLA', value: ENTITY.RESOLUTION_SLA },
     ],
     cta: {
-      href: `mailto:${ENTITY.GRIEVANCE_EMAIL}?subject=SAHAYY%20Privacy%20Grievance`,
+      href: `mailto:${ENTITY.GRIEVANCE_EMAIL}?subject=ZAHAYY%20Privacy%20Grievance`,
       label: 'Email Grievance Officer',
     },
   },
@@ -122,11 +122,11 @@ export function Contact() {
             </span>
             <h1 className={styles.heroTitle}>Contact Information</h1>
             <p className={styles.heroMeta}>
-              SAHAYY · SHAW Technologies · New Delhi, India
+              ZAHAYY · SHAW Technologies · New Delhi, India
               <br />
               This page serves as the official contact information page for{' '}
               <strong>Mahesh Pratap</strong> as the legal entity and developer
-              of the SAHAYY application on Google Play.
+              of the ZAHAYY application on Google Play.
             </p>
           </header>
 
@@ -188,7 +188,7 @@ export function Contact() {
 
           {/* Footer note */}
           <p className={styles.footerNote}>
-            SAHAYY Platform · Smart Access &amp; Holistic Assistance for You ·{' '}
+            ZAHAYY Platform · Smart Access &amp; Holistic Assistance for You ·{' '}
             <Link href="/privacy-policy" className={styles.footerLink}>
               Privacy Policy
             </Link>

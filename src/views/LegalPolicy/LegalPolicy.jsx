@@ -50,7 +50,7 @@ const TRUST_PILLARS = [
     badge: 'No Ad Brokers',
     title: 'Zero Ads & Never Sold',
     description:
-      'SAHAYY does not monetize citizen data, run behavioral tracking ads, or sell information to third-party data brokers.',
+      'ZAHAYY does not monetize citizen data, run behavioral tracking ads, or sell information to third-party data brokers.',
   },
   {
     id: 'erasure',
@@ -67,11 +67,11 @@ const POLICY_SECTIONS = [
     num: '01',
     title: 'Introduction & Data Fiduciary Notice',
     summary:
-      'SAHAYY (Smart Access & Holistic Assistance for You) is a civic intelligence platform operating in India. Under the Digital Personal Data Protection Act, 2023 (DPDP Act 2023), SAHAYY serves as the Data Fiduciary responsible for determining the purpose and means of processing your digital personal data.',
+      'ZAHAYY (Smart Access & Holistic Assistance for You) is a civic intelligence platform operating in India. Under the Digital Personal Data Protection Act, 2023 (DPDP Act 2023), ZAHAYY serves as the Data Fiduciary responsible for determining the purpose and means of processing your digital personal data.',
     points: [
       'Commitment to the core data principles of lawfulness, fairness, transparency, purpose limitation, and data minimization.',
       'In accordance with Section 5(3) of the DPDP Act 2023, you have the right to access this privacy policy and related notices in English or any of the 22 languages specified in the Eighth Schedule to the Constitution of India upon request to our Grievance Officer.',
-      'By using SAHAYY, you acknowledge that your personal data is collected and processed strictly to deliver hyper-local civic intelligence and assistance.',
+      'By using ZAHAYY, you acknowledge that your personal data is collected and processed strictly to deliver hyper-local civic intelligence and assistance.',
     ],
   },
   {
@@ -97,7 +97,7 @@ const POLICY_SECTIONS = [
     num: '03',
     title: 'Location Data & Future Civic Services',
     summary:
-      'SAHAYY requires geographic context because civic issues and municipal updates are inherently geographic. We store your current and hometown location to power targeted civic features.',
+      'ZAHAYY requires geographic context because civic issues and municipal updates are inherently geographic. We store your current and hometown location to power targeted civic features.',
     callout: 'Important: Your location is never used for commercial advertising, user profiling, or shared with marketing networks.',
     points: [
       'Hyper-Local News & Advisories: Filtering out distant reports and delivering news relevant to your sector, ward, and district.',
@@ -113,7 +113,7 @@ const POLICY_SECTIONS = [
     num: '04',
     title: 'Purpose of Processing & Lawful Grounds',
     summary:
-      'Every processing activity at SAHAYY is grounded in explicit, affirmative citizen consent under Section 6 of the DPDP Act 2023.',
+      'Every processing activity at ZAHAYY is grounded in explicit, affirmative citizen consent under Section 6 of the DPDP Act 2023.',
     points: [
       'Consent as Primary Basis: You provide free, specific, informed, and unambiguous consent when registering, granting location permissions, and selecting civic interests.',
       'Withdrawal of Consent: You have the right to withdraw your consent at any time without negative consequences to existing lawful processing.',
@@ -142,7 +142,7 @@ const POLICY_SECTIONS = [
     num: '06',
     title: 'Product Analytics & Session Recordings',
     summary:
-      `SAHAYY uses ${analyticsProcessor} to understand which briefs, topics, and cards are useful. This is separate from AI summarization.`,
+      `ZAHAYY uses ${analyticsProcessor} to understand which briefs, topics, and cards are useful. This is separate from AI summarization.`,
     points: [
       'Production builds can record sampled sessions. Development builds do not.',
       'Personal screens are masked: sign-in, onboarding, profile, interests, grievance, feedback, and delete account. The search field is masked. Feed text and images stay visible.',
@@ -155,7 +155,7 @@ const POLICY_SECTIONS = [
     num: '07',
     title: 'AI Summarization & Citizen Privacy',
     summary:
-      'SAHAYY uses Large Language Models (LLMs) to synthesize complex news articles and government gazettes into concise civic bullet briefs.',
+      'ZAHAYY uses Large Language Models (LLMs) to synthesize complex news articles and government gazettes into concise civic bullet briefs.',
     points: [
       'Public Data Only: AI summarization operates exclusively on publicly accessible publisher news feeds, RSS feeds, and official government press releases.',
       'Zero Model Training on Citizen Data: Your personal profile, email, name, location, and reading habits are NEVER transmitted to external AI providers for model training or fine-tuning. Product analytics described above is a separate processor and is not an AI training feed.',
@@ -167,7 +167,7 @@ const POLICY_SECTIONS = [
     num: '08',
     title: 'Data Retention & Instant Account Deletion',
     summary:
-      `Deleting your account immediately removes the personal data Sahay stores. Analytics copies held by ${analyticsProcessor} follow the retention described below.`,
+      `Deleting your account immediately removes the personal data Zahayy stores. Analytics copies held by ${analyticsProcessor} follow the retention described below.`,
     points: [
       'Self-Serve In-App Deletion: Navigate to Profile › Delete Account to permanently delete your account at any time.',
       'Web deletion without the app: Open https://zahayy.com/delete-account, enter the Google email on your account, and confirm the code we send. Deletion is immediate.',
@@ -210,9 +210,9 @@ const POLICY_SECTIONS = [
     num: '11',
     title: 'Protection of Children',
     summary:
-      'SAHAYY is committed to protecting the privacy of minors in strict alignment with Section 9 of the DPDP Act 2023.',
+      'ZAHAYY is committed to protecting the privacy of minors in strict alignment with Section 9 of the DPDP Act 2023.',
     points: [
-      'SAHAYY does not engage in behavioral monitoring, tracking, or targeted advertising directed at children under the age of 18. Product analytics is not directed at children and is not used for advertising.',
+      'ZAHAYY does not engage in behavioral monitoring, tracking, or targeted advertising directed at children under the age of 18. Product analytics is not directed at children and is not used for advertising.',
       'If you are under 18 years of age, you should use the application with the guidance and consent of a parent or lawful guardian.',
       'Parents or guardians who believe their child has submitted personal data without consent may contact our Grievance Officer for immediate erasure.',
     ],
@@ -246,7 +246,7 @@ const DATA_SAFETY = [
   { field: 'Device ID & Tokens', category: 'Technical Security', purpose: 'Session security & anti-abuse', shared: 'Never shared', retention: 'Invalidated on logout/deletion' },
   { field: 'Product Analytics Events', category: 'App Activity', purpose: 'Product analytics: app opens, brief opens, topics, card ids, swipe counts, session length', shared: `${analyticsProcessor} (product analytics)`, retention: analyticsRetention },
   { field: 'Internal User ID', category: 'Technical', purpose: 'Link product analytics to an account without name, email, or phone', shared: `${analyticsProcessor} (product analytics)`, retention: analyticsRetention },
-  { field: 'Analytics Install ID', category: 'Technical', purpose: 'The analytics processor assigns an install id before sign-in. This is separate from Sahay session tokens and push tokens.', shared: `${analyticsProcessor} (product analytics)`, retention: analyticsRetention },
+  { field: 'Analytics Install ID', category: 'Technical', purpose: 'The analytics processor assigns an install id before sign-in. This is separate from Zahayy session tokens and push tokens.', shared: `${analyticsProcessor} (product analytics)`, retention: analyticsRetention },
   { field: 'Session Recordings', category: 'App Activity', purpose: 'Sampled production screenshots of in-app use. Personal screens and search are masked. A recording can show the area name on the location chip.', shared: `${analyticsProcessor} (session replay)`, retention: analyticsRetention },
 ];
 
@@ -421,7 +421,7 @@ export function PrivacyPolicy() {
                 </div>
               </div>
               <a
-                href="mailto:support@sahayy.in?subject=SAHAYY%20Citizen%20Privacy%20Grievance%20%2F%20Inquiry"
+                href="mailto:support@sahayy.in?subject=ZAHAYY%20Citizen%20Privacy%20Grievance%20%2F%20Inquiry"
                 className={styles.emailBtn}
                 id="email-grievance-officer"
               >
@@ -436,7 +436,7 @@ export function PrivacyPolicy() {
 
           {/* Footer note */}
           <p className={styles.footerNote}>
-            SAHAYY Platform · Smart Access &amp; Holistic Assistance for You · v{META.VERSION}
+            ZAHAYY Platform · Smart Access &amp; Holistic Assistance for You · v{META.VERSION}
           </p>
 
         </div>

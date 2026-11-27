@@ -55,14 +55,14 @@ export function AppShowcase() {
     <section className={styles.section} id="see-it">
       <div className="wrap">
         <SectionHead
-          eyebrow="See SAHAYY in action"
+          eyebrow="See ZAHAYY in action"
           title="Real screens. Real product."
-          description="These are actual screenshots from the SAHAYY app, showing the news-card format and the topic filters that help shape your feed."
+          description="These are actual screenshots from the ZAHAYY app, showing the news-card format and the topic filters that help shape your feed."
         />
 
         <div
           className={styles.productCarousel}
-          aria-label="SAHAYY app screenshot carousel"
+          aria-label="ZAHAYY app screenshot carousel"
           {...containerProps}
         >
           <div

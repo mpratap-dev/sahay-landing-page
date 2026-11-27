@@ -2,11 +2,11 @@ import React from 'react';
 import SectionHead from '../../ui/SectionHead/SectionHead';
 import FeatureCard from './FeatureCard';
 import { FEATURES } from '../../../data/features';
-import styles from './WhySahay.module.css';
+import styles from './WhyZahayy.module.css';
 
-export function WhySahay() {
+export function WhyZahayy() {
   return (
-    <section className={styles.section} id="why-sahay">
+    <section className={styles.section} id="why-zahayy">
       <div className="wrap">
         <SectionHead
           eyebrow="Two pillars, one platform"
@@ -17,7 +17,7 @@ export function WhySahay() {
               Empowered action.
             </>
           }
-          description="SAHAY helps you understand what the government is doing and guides you to the right authority when you need help."
+          description="ZAHAYY helps you understand what the government is doing and guides you to the right authority when you need help."
         />
         <div className={styles.features}>
           {FEATURES.map((feature) => (
@@ -34,4 +34,4 @@ export function WhySahay() {
   );
 }
 
-export default WhySahay;
+export default WhyZahayy;

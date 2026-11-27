@@ -1,5 +1,5 @@
 import React from 'react';
-import styles from './WhySahay.module.css';
+import styles from './WhyZahayy.module.css';
 
 export function FeatureCard({ icon, title, description }) {
   return (

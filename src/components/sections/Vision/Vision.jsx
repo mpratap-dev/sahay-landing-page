@@ -15,14 +15,14 @@ export function Vision() {
               Built on authenticity, clarity and accessibility.
             </h2>
             <p>
-              SAHAY is built around three principles: <strong>Authenticity</strong> — information
+              ZAHAYY is built around three principles: <strong>Authenticity</strong> — information
               sourced directly from official and credible government sources.{' '}
               <strong>Clarity</strong> — simple, concise explanations without
               sensationalism. <strong>Accessibility</strong> — making government
               information and public services easier to discover and understand.
             </p>
             <p>
-              Ultimately, SAHAY aims to make citizens more informed, aware and
+              Ultimately, ZAHAYY aims to make citizens more informed, aware and
               empowered through information and assistance sourced from the appropriate authorities.
             </p>
           </div>

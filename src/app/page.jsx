@@ -1,7 +1,7 @@
 import React from 'react';
 import SiteLayout from '../components/layout/SiteLayout/SiteLayout';
 import Hero from '../components/sections/Hero/Hero';
-import WhySahay from '../components/sections/WhySahay/WhySahay';
+import WhyZahayy from '../components/sections/WhyZahayy/WhyZahayy';
 import AppShowcase from '../components/sections/AppShowcase/AppShowcase';
 import HowItWorks from '../components/sections/HowItWorks/HowItWorks';
 import Vision from '../components/sections/Vision/Vision';
@@ -13,7 +13,7 @@ export default function HomePage() {
   return (
     <SiteLayout mainId="top">
       <Hero />
-      <WhySahay />
+      <WhyZahayy />
       <AppShowcase />
       <HowItWorks />
       <Vision />

@@ -9,7 +9,7 @@ import { FORM_STEP, useDeleteAccount } from './use-delete-account';
 import styles from './DeleteAccount.module.css';
 
 const analyticsProcessor = analyticsProcessorName();
-const APP_NAME = 'SAHAYY';
+const APP_NAME = 'ZAHAYY';
 const DEVELOPER_NAME = 'SHAW Technologies';
 
 const DELETED_ON_CONFIRM = [
@@ -55,9 +55,9 @@ export function DeleteAccount() {
             <p className={styles.kicker}>
               {APP_NAME} · {DEVELOPER_NAME}
             </p>
-            <h1 className={styles.title}>Delete your SAHAYY account</h1>
+            <h1 className={styles.title}>Delete your ZAHAYY account</h1>
             <p className={styles.lead}>
-              Use this page to request that your SAHAYY account and associated
+              Use this page to request that your ZAHAYY account and associated
               personal data are deleted. Deletion is immediate once you confirm.
             </p>
           </header>
@@ -68,13 +68,13 @@ export function DeleteAccount() {
             </h2>
             <ol className={styles.steps}>
               <li>
-                <strong>If you still have the app:</strong> open SAHAYY, go to
+                <strong>If you still have the app:</strong> open ZAHAYY, go to
                 Profile › Delete Account, and confirm. That deletes your
                 account immediately.
               </li>
               <li>
                 <strong>If you have uninstalled the app:</strong> enter the
-                Google email on your SAHAYY account below. We email a 6-digit
+                Google email on your ZAHAYY account below. We email a 6-digit
                 code. Enter that code to permanently delete the account. This
                 cannot be undone.
               </li>

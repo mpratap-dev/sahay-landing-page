@@ -31,7 +31,7 @@ export default function NotFound() {
             The page you are looking for doesn&apos;t exist or has moved.
           </p>
           <Button variant="primary" href="/">
-            Back to SAHAYY
+            Back to ZAHAYY
           </Button>
         </div>
       </section>

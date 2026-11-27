@@ -74,7 +74,7 @@ export function DownloadApp() {
             </h2>
 
             <p className={styles.description}>
-              Your interests. Your news. Your SAHAYY.{' '}
+              Your interests. Your news. Your ZAHAYY.{' '}
               Get concise, curated news briefs designed around what matters to you — free to download.
             </p>
 

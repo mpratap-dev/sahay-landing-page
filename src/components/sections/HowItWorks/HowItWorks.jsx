@@ -10,10 +10,10 @@ export function HowItWorks() {
       <div className={`wrap ${styles.howGrid}`}>
         <div className={styles.howCopy}>
           <Eyebrow>Simple by design</Eyebrow>
-          <h2>How SAHAY helps you.</h2>
+          <h2>How ZAHAYY helps you.</h2>
           <p>
             From discovering what the government is doing to finding the right
-            authority for your civic issues — SAHAY is built to help you every step of the way.
+            authority for your civic issues — ZAHAYY is built to help you every step of the way.
           </p>
         </div>
 

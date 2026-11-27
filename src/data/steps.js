@@ -15,6 +15,6 @@ export const STEPS = [
     num: '03',
     title: 'Get help for civic issues',
     description:
-      'Facing a civic problem? SAHAY helps you identify the right government department, find official grievance portals, and understand the steps to raise a complaint.',
+      'Facing a civic problem? ZAHAYY helps you identify the right government department, find official grievance portals, and understand the steps to raise a complaint.',
   },
 ];

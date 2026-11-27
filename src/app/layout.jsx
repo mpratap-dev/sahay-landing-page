@@ -18,9 +18,9 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata = {
-  title: 'SAHAYY — News that fits your world',
+  title: 'ZAHAYY — News that fits your world',
   description:
-    'SAHAYY helps you stay informed with concise news shaped around your interests, without the noise.',
+    'ZAHAYY helps you stay informed with concise news shaped around your interests, without the noise.',
   icons: {
     icon: '/assets/favicon.ico',
   },
