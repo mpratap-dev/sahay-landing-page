@@ -170,7 +170,7 @@ const POLICY_SECTIONS = [
       `Deleting your account immediately removes the personal data Sahay stores. Analytics copies held by ${analyticsProcessor} follow the retention described below.`,
     points: [
       'Self-Serve In-App Deletion: Navigate to Profile › Delete Account to permanently delete your account at any time.',
-      'Web deletion without the app: Open https://sahayy.in/delete-account, enter the Google email on your account, and confirm the code we send. Deletion is immediate.',
+      'Web deletion without the app: Open https://zahayy.com/delete-account, enter the Google email on your account, and confirm the code we send. Deletion is immediate.',
       'Complete Database Cascade: Upon confirming deletion, your User record, email, stored locations, interest areas, topic preferences, saved bookmarks, device push tokens, and notification delivery records are permanently wiped.',
       'Session Invalidation: All cryptographic refresh tokens and active identities are immediately revoked.',
       'Feedback Anonymization: Any submitted feedback messages are permanently detached from your user identity.',
@@ -199,7 +199,7 @@ const POLICY_SECTIONS = [
     points: [
       'Right to Access Information (Section 11): Right to obtain a summary of your personal data being processed and third parties with whom it has been shared.',
       'Right to Correction & Updating (Section 12): Right to correct inaccurate data or update outdated personal details.',
-      'Right to Erasure (Section 12): Right to have your personal data permanently erased using our in-app deletion tool or the web deletion page at https://sahayy.in/delete-account.',
+      'Right to Erasure (Section 12): Right to have your personal data permanently erased using our in-app deletion tool or the web deletion page at https://zahayy.com/delete-account.',
       'Right of Grievance Redressal (Section 13): Right to readily available grievance redressal from our designated Grievance Officer.',
       'Right to Nominate (Section 14): Right to designate an individual to exercise your data rights in the event of death or incapacity.',
       'Right to Escalate to DPBI: If unresolved by our Grievance Officer, you have the right to lodge a complaint with the Data Protection Board of India.',

@@ -36,7 +36,7 @@ jobs:
       - name: Build project
         run: npm run build
         env:
-          NEXT_PUBLIC_API_URL: "${{ vars.NEXT_PUBLIC_API_URL || vars.VITE_API_URL || 'https://sahay-backend-42jz.onrender.com' }}"
+          NEXT_PUBLIC_API_URL: "${{ vars.NEXT_PUBLIC_API_URL || vars.VITE_API_URL || 'https://api.zahayy.com' }}"
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
