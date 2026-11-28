@@ -23,8 +23,8 @@ const OFFICER = {
   NAME: 'Mahesh Pratap',
   DESIGNATION: 'Grievance Redressal Officer & Data Protection Officer',
   ORGANIZATION: 'SHAW Technologies',
-  EMAIL: 'support@sahayy.in',
-  LEGAL_EMAIL: 'grievance@sahayy.in',
+  EMAIL: 'support@zahayy.com',
+  LEGAL_EMAIL: 'grievance@zahayy.com',
   LOCATION: 'New Delhi, Delhi, India',
   ACKNOWLEDGMENT_TIMELINE: 'Within 24 to 48 hours',
   RESOLUTION_TIMELINE: 'Within 15 to 30 calendar days',
@@ -405,11 +405,11 @@ export function PrivacyPolicy() {
                 </div>
                 <div className={styles.officerField}>
                   <span className={styles.officerLabel}>Support Email</span>
-                  <a href="mailto:support@sahayy.in" className={styles.officerEmail}>{OFFICER.EMAIL}</a>
+                  <a href="mailto:support@zahayy.com" className={styles.officerEmail}>{OFFICER.EMAIL}</a>
                 </div>
                 <div className={styles.officerField}>
                   <span className={styles.officerLabel}>Grievance Email</span>
-                  <a href="mailto:grievance@sahayy.in" className={styles.officerEmail}>{OFFICER.LEGAL_EMAIL}</a>
+                  <a href="mailto:grievance@zahayy.com" className={styles.officerEmail}>{OFFICER.LEGAL_EMAIL}</a>
                 </div>
                 <div className={styles.officerField}>
                   <span className={styles.officerLabel}>Acknowledgment SLA</span>
@@ -421,7 +421,7 @@ export function PrivacyPolicy() {
                 </div>
               </div>
               <a
-                href="mailto:support@sahayy.in?subject=ZAHAYY%20Citizen%20Privacy%20Grievance%20%2F%20Inquiry"
+                href="mailto:support@zahayy.com?subject=ZAHAYY%20Citizen%20Privacy%20Grievance%20%2F%20Inquiry"
                 className={styles.emailBtn}
                 id="email-grievance-officer"
               >

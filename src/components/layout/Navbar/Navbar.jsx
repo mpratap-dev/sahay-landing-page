@@ -4,6 +4,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Button from '../../ui/Button/Button';
 import { NAV_LINKS, toHomeHash } from '../../../data/navigation';
+import { PLAY_STORE_URL } from '../../../data/store';
 import logoImg from '../../../assets/images/sahay-logo.png';
 import styles from './Navbar.module.css';
 
@@ -38,7 +39,7 @@ export function Navbar() {
           </div>
 
           <div className={styles.navActions}>
-            <Link href="https://play.google.com/store/apps/details?id=com.shaw.sahayy" target="_blank" aria-label="ZAHAYY play store">
+            <Link href={PLAY_STORE_URL} target="_blank" aria-label="ZAHAYY play store">
               <Button
                 variant="secondary"
                 className={styles.desktopBtn}

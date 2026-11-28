@@ -25,7 +25,7 @@ const DELETED_ON_CONFIRM = [
 const KEPT_AFTER_DELETE = [
   'Feedback messages, with your user id removed so they are no longer linked to you',
   'Public news and civic content, which is not personal data',
-  `Product analytics events and session recordings held by ${analyticsProcessor}. Deleting your account stops that device from sending more events as you. Those copies stay until you email the grievance officer at support@sahayy.in, or until the ${analyticsProcessor} project retention window ends, whichever comes first`,
+  `Product analytics events and session recordings held by ${analyticsProcessor}. Deleting your account stops that device from sending more events as you. Those copies stay until you email the grievance officer at support@zahayy.com, or until the ${analyticsProcessor} project retention window ends, whichever comes first`,
 ];
 
 export function DeleteAccount() {

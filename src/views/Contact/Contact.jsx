@@ -11,9 +11,9 @@ const ENTITY = {
   ORGANIZATION: 'SHAW Technologies',
   APP: 'ZAHAYY – Smart Access & Holistic Assistance for You',
   LOCATION: 'New Delhi, Delhi, India',
-  ENTITY_EMAIL: 'mahesh.pratap@sahayy.in',
-  SUPPORT_EMAIL: 'support@sahayy.in',
-  GRIEVANCE_EMAIL: 'grievance@sahayy.in',
+  ENTITY_EMAIL: 'mahesh.pratap@zahayy.com',
+  SUPPORT_EMAIL: 'support@zahayy.com',
+  GRIEVANCE_EMAIL: 'grievance@zahayy.com',
   ACKNOWLEDGMENT_SLA: 'Within 24 to 48 hours',
   RESOLUTION_SLA: 'Within 15 to 30 calendar days',
 };
