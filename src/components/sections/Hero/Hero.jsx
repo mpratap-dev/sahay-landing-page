@@ -20,7 +20,12 @@ export function Hero() {
             and city.
           </p>
           <div className={styles.cta}>
-            <Button variant="primary" href={PLAY_STORE_URL}>
+            <Button
+              variant="primary"
+              href={PLAY_STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Get it on Google Play
             </Button>
             <Button variant="secondary" href="#features">

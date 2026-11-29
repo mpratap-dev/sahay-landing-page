@@ -16,7 +16,12 @@ export function DownloadApp() {
             Stay <span className={styles.lime}>ahead.</span>
           </h2>
           <p className={styles.sub}>Make room for what matters.</p>
-          <Button variant="primary" href={PLAY_STORE_URL}>
+          <Button
+            variant="primary"
+            href={PLAY_STORE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Get it on Google Play
           </Button>
         </Reveal>
