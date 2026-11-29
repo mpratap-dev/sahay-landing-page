@@ -1,40 +1,39 @@
 import React from 'react';
-import { DM_Sans, Playfair_Display } from 'next/font/google';
+import { Newsreader, Hanken_Grotesk } from 'next/font/google';
 import '../styles/global.css';
 
-const dmSans = DM_Sans({
+const newsreader = Newsreader({
   subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
-  variable: '--font-dm-sans',
+  weight: ['400', '500'],
+  style: ['normal', 'italic'],
+  variable: '--font-serif',
   display: 'swap',
 });
 
-const playfairDisplay = Playfair_Display({
+const hankenGrotesk = Hanken_Grotesk({
   subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  style: ['normal', 'italic'],
-  variable: '--font-playfair',
+  weight: ['400', '500', '600'],
+  variable: '--font-sans',
   display: 'swap',
 });
 
 export const metadata = {
-  title: 'ZAHAYY — News that fits your world',
+  title: 'ZAHAYY — News, distilled to what matters',
   description:
-    'ZAHAYY helps you stay informed with concise news shaped around your interests, without the noise.',
+    'Concise AI briefs from trusted sources, shaped around your interests and city.',
   icons: {
     icon: '/assets/favicon.ico',
   },
 };
 
 export const viewport = {
-  themeColor: '#070F21',
+  themeColor: '#FFFFFF',
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${dmSans.variable} ${playfairDisplay.variable}`}>
+    <html lang="en" className={`${newsreader.variable} ${hankenGrotesk.variable}`}>
       <body>{children}</body>
     </html>
   );
 }
-

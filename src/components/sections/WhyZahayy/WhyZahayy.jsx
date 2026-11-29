@@ -1,34 +1,26 @@
 import React from 'react';
-import SectionHead from '../../ui/SectionHead/SectionHead';
-import FeatureCard from './FeatureCard';
+import Reveal from '../../ui/Reveal/Reveal';
 import { FEATURES } from '../../../data/features';
 import styles from './WhyZahayy.module.css';
 
 export function WhyZahayy() {
   return (
-    <section className={styles.section} id="why-zahayy">
+    <section className={`sec ${styles.why}`} id="why-zahayy">
       <div className="wrap">
-        <SectionHead
-          eyebrow="Two pillars, one platform"
-          title={
-            <>
-              Informed citizens.
-              <br />
-              Empowered action.
-            </>
-          }
-          description="ZAHAYY helps you understand what the government is doing and guides you to the right authority when you need help."
-        />
-        <div className={styles.features}>
-          {FEATURES.map((feature) => (
-            <FeatureCard
-              key={feature.title}
-              icon={feature.icon}
-              title={feature.title}
-              description={feature.description}
-            />
+        <Reveal className={styles.head}>
+          <h2 className={styles.title}>Why ZAHAYY?</h2>
+          <p className={styles.sub}>A smarter way to stay informed.</p>
+        </Reveal>
+
+        <Reveal className={styles.grid}>
+          {FEATURES.map((item) => (
+            <div key={item.label} className={styles.cell}>
+              <h4 className={styles.label}>{item.label}</h4>
+              <h3 className={styles.cellTitle}>{item.title}</h3>
+              <p className={styles.cellDesc}>{item.description}</p>
+            </div>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

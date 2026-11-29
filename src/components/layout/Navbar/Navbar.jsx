@@ -1,64 +1,81 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import Link from 'next/link';
-import Button from '../../ui/Button/Button';
+import Image from 'next/image';
 import { NAV_LINKS, toHomeHash } from '../../../data/navigation';
-import { PLAY_STORE_URL } from '../../../data/store';
-import logoImg from '../../../assets/images/sahay-logo.png';
 import styles from './Navbar.module.css';
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
+  const closeMenu = useCallback(() => {
+    setIsOpen(false);
+  }, []);
+
   const toggleMenu = () => {
     setIsOpen((prev) => !prev);
   };
 
-  const closeMenu = () => {
-    setIsOpen(false);
-  };
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const handleKeyDown = (event) => {
+      if (event.key === 'Escape') {
+        closeMenu();
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, closeMenu]);
 
   return (
-    <header className={styles.navShell}>
-      <div className="wrap">
-        <nav className={styles.nav} aria-label="Main navigation">
-          <Link className={styles.brand} href="/" aria-label="ZAHAYY home" onClick={closeMenu}>
-            <img src={logoImg?.src || logoImg} alt="ZAHAYY logo" width="155" height="42" />
-          </Link>
+    <header className={styles.nav}>
+      <div className={`wrap ${styles.navInner}`}>
+        <Link className={styles.logo} href="/" aria-label="ZAHAYY home" onClick={closeMenu}>
+          <Image src="/logo.png" alt="ZAHAYY" width={104} height={22} priority />
+        </Link>
 
-          <div
-            className={`${styles.navLinks} ${isOpen ? styles.open : ''}`}
-            id="navLinks"
-          >
-            {NAV_LINKS.map((link) => (
-              <a key={link.href} href={toHomeHash(link.href)} onClick={closeMenu}>
-                {link.label}
-              </a>
-            ))}
-          </div>
-
-          <div className={styles.navActions}>
-            <Link href={PLAY_STORE_URL} target="_blank" aria-label="ZAHAYY play store">
-              <Button
-                variant="secondary"
-                className={styles.desktopBtn}
-              >
-                Get the app ↗
-              </Button>
-            </Link>
-            <button
-              className={styles.menuToggle}
-              id="menuToggle"
-              aria-label={isOpen ? 'Close navigation' : 'Open navigation'}
-              aria-expanded={isOpen}
-              onClick={toggleMenu}
-            >
-              {isOpen ? '×' : '☰'}
-            </button>
-          </div>
+        <nav className={styles.links} aria-label="Primary">
+          {NAV_LINKS.map((link) => (
+            <a key={link.href} href={toHomeHash(link.href)}>
+              {link.label}
+            </a>
+          ))}
         </nav>
+
+        <a className={styles.cta} href={toHomeHash('#get')}>
+          Get the app
+        </a>
+
+        <button
+          type="button"
+          className={styles.burger}
+          aria-expanded={isOpen}
+          aria-controls="mobile-menu"
+          aria-label={isOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          onClick={toggleMenu}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
       </div>
+
+      <nav
+        id="mobile-menu"
+        className={`${styles.menu} ${isOpen ? styles.open : ''}`}
+        aria-label="Mobile"
+        hidden={!isOpen}
+      >
+        {NAV_LINKS.map((link) => (
+          <a key={link.href} href={toHomeHash(link.href)} onClick={closeMenu}>
+            {link.label}
+          </a>
+        ))}
+        <a className={styles.menuBtn} href={toHomeHash('#get')} onClick={closeMenu}>
+          Get the app
+        </a>
+      </nav>
     </header>
   );
 }

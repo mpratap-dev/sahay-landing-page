@@ -1,32 +1,25 @@
 import React from 'react';
-import Eyebrow from '../../ui/Eyebrow/Eyebrow';
-import StepCard from './StepCard';
+import Reveal from '../../ui/Reveal/Reveal';
 import { STEPS } from '../../../data/steps';
 import styles from './HowItWorks.module.css';
 
 export function HowItWorks() {
   return (
-    <section className={styles.section} id="how-it-works">
-      <div className={`wrap ${styles.howGrid}`}>
-        <div className={styles.howCopy}>
-          <Eyebrow>Simple by design</Eyebrow>
-          <h2>How ZAHAYY helps you.</h2>
-          <p>
-            From discovering what the government is doing to finding the right
-            authority for your civic issues — ZAHAYY is built to help you every step of the way.
-          </p>
-        </div>
+    <section className={`sec ${styles.how}`} id="how-it-works">
+      <div className="wrap">
+        <Reveal>
+          <h2 className={styles.title}>Three steps. That&apos;s it.</h2>
+        </Reveal>
 
-        <div className={styles.steps}>
+        <Reveal as="ol" className={styles.steps}>
           {STEPS.map((step) => (
-            <StepCard
-              key={step.num}
-              num={step.num}
-              title={step.title}
-              description={step.description}
-            />
+            <li key={step.num} className={styles.step}>
+              <i className={styles.num}>{step.num}</i>
+              <h3 className={styles.stepTitle}>{step.title}</h3>
+              <p className={styles.stepDesc}>{step.description}</p>
+            </li>
           ))}
-        </div>
+        </Reveal>
       </div>
     </section>
   );

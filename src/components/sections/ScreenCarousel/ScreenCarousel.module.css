@@ -1,0 +1,99 @@
+.section {
+  overflow: hidden;
+}
+
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.04;
+  font-size: clamp(36px, 5.2vw, 68px);
+  margin: 0;
+}
+
+.sub {
+  color: var(--muted);
+  font-size: 19px;
+  margin: 14px 0 0;
+  max-width: 42ch;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.navBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 22px;
+  line-height: 1;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.navBtn:hover {
+  border-color: var(--ink);
+  background: var(--soft);
+}
+
+.viewport {
+  width: 100%;
+  overflow: hidden;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.grabbing {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.rail {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: min(70vw, 300px);
+  margin-right: 24px;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+}
+
+.poster {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .card {
+    width: 68vw;
+    margin-right: 16px;
+  }
+}

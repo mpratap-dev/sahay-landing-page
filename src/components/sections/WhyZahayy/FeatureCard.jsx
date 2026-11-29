@@ -1,14 +1,14 @@
 import React from 'react';
 import styles from './WhyZahayy.module.css';
 
-export function FeatureCard({ icon, title, description }) {
+export function FeatureCard({ size = 'standard', eyebrow, title, description }) {
+  const sizeClass = size === 'wide' ? styles.cardWide : styles.cardStandard;
+
   return (
-    <article className={styles.feature}>
-      <div className={styles.featureIcon} aria-hidden="true">
-        {icon}
-      </div>
-      <h3 className={styles.featureTitle}>{title}</h3>
-      <p className={styles.featureDesc}>{description}</p>
+    <article className={`${styles.card} ${sizeClass}`}>
+      <span className={styles.cardEyebrow}>{eyebrow}</span>
+      <h3 className={styles.cardTitle}>{title}</h3>
+      <p className={styles.cardDesc}>{description}</p>
     </article>
   );
 }

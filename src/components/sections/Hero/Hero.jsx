@@ -1,39 +1,41 @@
 import React from 'react';
-import Eyebrow from '../../ui/Eyebrow/Eyebrow';
 import Button from '../../ui/Button/Button';
-import HeroVisual from './HeroVisual';
+import PhoneFrame from '../../ui/PhoneFrame/PhoneFrame';
+import Reveal from '../../ui/Reveal/Reveal';
+import { PLAY_STORE_URL } from '../../../data/store';
 import styles from './Hero.module.css';
 
 export function Hero() {
   return (
-    <section className={styles.hero} id="hero">
-      <div className={`wrap ${styles.heroGrid}`}>
-        <div>
-          <Eyebrow>Keeping citizens informed and empowered</Eyebrow>
+    <section className={styles.hero}>
+      <div className={`wrap ${styles.wrap}`}>
+        <Reveal>
           <h1 className={styles.title}>
-            Government information,{' '}
-            <span className={styles.gradient}>made accessible.</span>
+            News, distilled
+            <br />
+            to what <span className={styles.lime}>matters.</span>
           </h1>
-          <p className={styles.heroCopy}>
-            ZAHAYY bridges the gap between citizens and the government — bringing
-            you authentic updates, AI-generated summaries, and guidance to help
-            you find the right authority when you need help.
+          <p className={styles.sub}>
+            Concise AI briefs from trusted sources, shaped around your interests
+            and city.
           </p>
-          <div className={styles.actions}>
-            <Button variant="primary" href="#how-it-works">
-              Discover how it works <span aria-hidden="true">↗</span>
+          <div className={styles.cta}>
+            <Button variant="primary" href={PLAY_STORE_URL}>
+              Get it on Google Play
             </Button>
-            <Button variant="secondary" href="#see-it">
-              Explore real app screens
+            <Button variant="secondary" href="#features">
+              Explore the app
             </Button>
           </div>
-          <div className={styles.quietProof}>
-            <span className={styles.dot} />
-            Authentic sources. No sensationalism. No noise.
-          </div>
-        </div>
+        </Reveal>
 
-        <HeroVisual />
+        <Reveal className={styles.ph}>
+          <PhoneFrame
+            videoSrc="/brief-slide.mp4"
+            poster="/feed.webp"
+            alt="ZAHAYY app card feed preview"
+          />
+        </Reveal>
       </div>
     </section>
   );

@@ -1,3 +1,4 @@
-export const ANDROID_PACKAGE = 'com.shaw.zahayy';
-
-export const PLAY_STORE_URL = `https://play.google.com/store/apps/details?id=${ANDROID_PACKAGE}`;
+// TODO: Replace placeholder '#' URL with production Google Play link.
+export const PLAY_STORE_URL = '#';
+export const PRIVACY_URL = '/privacy-policy';
+export const TERMS_URL = '/privacy-policy#disclosures-heading';

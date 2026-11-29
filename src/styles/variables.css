@@ -1,14 +1,17 @@
 :root {
-  --bg: #070f21;
-  --panel: #0d1930;
-  --panel2: #101e38;
-  --line: #223453;
-  --text: #f4f7ff;
-  --muted: #a9b6cc;
-  --blue: #3b82f6;
-  --teal: #14d8c6;
-  --purple: #8b5cf6;
-  --serif: var(--font-playfair), "Playfair Display", Georgia, serif;
-  --sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
-  --max: 1160px;
+  --bg: #ffffff;
+  --ink: #101828;
+  --muted: #5b6474;
+  --lime: #b9e769;
+  --line: #e5e7eb;
+  --soft: #f7f8fa;
+  --serif: var(--font-serif), Georgia, "Times New Roman", serif;
+  --sans: var(--font-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --max: 1180px;
+  --pad: clamp(20px, 5vw, 64px);
+  --section-gap: clamp(56px, 7vw, 96px);
+  /* Legacy aliases for secondary routes (/contact, /privacy-policy, /delete-account) */
+  --text: var(--ink);
+  --panel: var(--soft);
+  --panel2: var(--bg);
 }

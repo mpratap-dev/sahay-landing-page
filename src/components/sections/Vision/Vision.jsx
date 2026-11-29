@@ -1,34 +1,33 @@
 import React from 'react';
-import VisionOrbit from './VisionOrbit';
+import Reveal from '../../ui/Reveal/Reveal';
 import styles from './Vision.module.css';
+
+const PLANNED_ITEMS = [
+  'Local Intelligence',
+  'Proactive Area Alerts',
+  'Civic Assistant',
+];
 
 export function Vision() {
   return (
-    <section className={styles.vision} id="our-vision">
+    <section className={`sec ${styles.next}`} id="whats-next">
       <div className="wrap">
-        <div className={styles.visionCard}>
-          <div>
-            <span className={styles.futureLabel}>
-              Our approach · What we stand for
-            </span>
-            <h2 className={styles.title}>
-              Built on authenticity, clarity and accessibility.
-            </h2>
-            <p>
-              ZAHAYY is built around three principles: <strong>Authenticity</strong> — information
-              sourced directly from official and credible government sources.{' '}
-              <strong>Clarity</strong> — simple, concise explanations without
-              sensationalism. <strong>Accessibility</strong> — making government
-              information and public services easier to discover and understand.
-            </p>
-            <p>
-              Ultimately, ZAHAYY aims to make citizens more informed, aware and
-              empowered through information and assistance sourced from the appropriate authorities.
-            </p>
-          </div>
+        <Reveal>
+          <span className={styles.tag}>Not available yet</span>
+          <h2 className={styles.title}>What&apos;s next.</h2>
+          <p className={styles.lead}>
+            Beyond the news. Closer to your neighbourhood.
+          </p>
+        </Reveal>
 
-          <VisionOrbit />
-        </div>
+        <Reveal as="ul" className={styles.list}>
+          {PLANNED_ITEMS.map((item) => (
+            <li key={item} className={styles.row}>
+              <span>{item}</span>
+              <small className={styles.status}>Planned</small>
+            </li>
+          ))}
+        </Reveal>
       </div>
     </section>
   );

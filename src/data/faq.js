@@ -2,21 +2,26 @@ export const FAQS = [
   {
     question: 'What is ZAHAYY?',
     answer:
-      'ZAHAYY (Smart Access and Holistic Assistance for You) is a citizen-focused digital platform that bridges the information gap between citizens and the government. It provides authentic government updates with AI-generated summaries and helps citizens find the right authority for civic issues.',
+      'ZAHAYY is a calm, personalized news app that distills reporting from trusted sources into concise, neutral briefs — shaped around your interests and city.',
   },
   {
-    question: 'What kind of government updates does ZAHAYY cover?',
+    question: 'Where does ZAHAYY get its news?',
     answer:
-      'ZAHAYY covers government schemes and benefits, job vacancies and exam results, infrastructure projects, public welfare initiatives, policy announcements, and other important developments that affect citizens across India.',
+      'ZAHAYY curates news from PIB, The Hindu, and Business Standard. Every summary links directly to the original article so you can always verify the source.',
   },
   {
-    question: 'How does ZAHAYY help with civic issues?',
+    question: 'How do Morning and Evening Briefs work?',
     answer:
-      "When you face a civic problem — such as a damaged road, water supply disruption, or sanitation issue — ZAHAYY helps you identify the responsible government department, find official grievance portals, and understand the steps to raise a complaint or seek assistance.",
+      'Instead of an endless feed, ZAHAYY delivers finite Morning and Evening editions of the most relevant stories so you can catch up in minutes and move on.',
   },
   {
-    question: 'Where does the information come from?',
+    question: 'How does personalization work?',
     answer:
-      'All information on ZAHAYY is sourced directly from official government sources. We present it through concise, AI-generated summaries without sensationalism or editorial distortion, so you get authentic information that is easy to discover and understand.',
+      'You select your interests, current city, and hometown once. As you read, simple feedback on each story refines what ZAHAYY surfaces next.',
+  },
+  {
+    question: 'What is coming next?',
+    answer:
+      'Local Intelligence, Proactive Area Alerts, and a Civic Assistant are currently planned on our roadmap. None of these features are available today.',
   },
 ];

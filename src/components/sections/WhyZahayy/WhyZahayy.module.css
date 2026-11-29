@@ -1,66 +1,69 @@
-.section {
-  padding: 88px 0;
+.head {
+  max-width: 760px;
 }
 
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-}
-
-.feature {
-  border: 1px solid var(--line);
-  border-radius: 21px;
-  padding: 26px;
-  background: linear-gradient(150deg, rgba(20, 37, 65, 0.79), rgba(13, 25, 48, 0.7));
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-}
-
-.feature:hover {
-  transform: translateY(-3px);
-  border-color: #5e84c2;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-}
-
-.featureIcon {
-  display: grid;
-  place-items: center;
-  width: 43px;
-  height: 43px;
-  border-radius: 13px;
-  margin-bottom: 20px;
-  background: linear-gradient(145deg, rgba(59, 130, 246, 0.18), rgba(139, 92, 246, 0.17));
-  border: 1px solid rgba(147, 197, 253, 0.14);
-  color: #a7cbff;
-  font-size: 19px;
-}
-
-.featureTitle {
+.title {
   font-family: var(--serif);
-  font-size: 21px;
-  margin-bottom: 8px;
-  color: var(--text);
-  font-weight: 600;
+  font-weight: 400;
   letter-spacing: -0.02em;
-}
-
-.featureDesc {
+  line-height: 1.04;
+  font-size: clamp(36px, 5.2vw, 68px);
   margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.75;
 }
 
-@media (max-width: 680px) {
-  .section {
-    padding: 65px 0;
-  }
+.sub {
+  color: var(--muted);
+  font-size: 21px;
+  margin: 20px 0 0;
+}
 
-  .features {
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 52px;
+  border-top: 1px solid var(--line);
+}
+
+.cell {
+  padding: 36px 40px 40px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cell:nth-child(even) {
+  padding: 36px 0 40px 40px;
+  border-left: 1px solid var(--line);
+}
+
+.label {
+  font: 500 15px / 1 var(--sans);
+  color: var(--muted);
+  margin: 0 0 20px;
+}
+
+.cellTitle {
+  font-family: var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  font-size: clamp(24px, 2.6vw, 32px);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.cellDesc {
+  color: var(--muted);
+  margin: 14px 0 0;
+  max-width: 34ch;
+}
+
+@media (max-width: 700px) {
+  .grid {
     grid-template-columns: 1fr;
+    margin-top: 56px;
   }
 
-  .feature {
-    padding: 23px;
+  .cell,
+  .cell:nth-child(even) {
+    padding: 36px 0;
+    border-left: 0;
   }
 }

@@ -1,20 +1,22 @@
 export const FEATURES = [
   {
-    icon: '◎',
-    title: 'Government updates, in one place',
-    description:
-      'Schemes, job vacancies, infrastructure projects, welfare initiatives and policy announcements — all sourced from official government channels and presented clearly.',
+    label: 'Daily Briefs',
+    title: 'Your day, in 5 minutes.',
+    description: 'Morning and Evening editions designed to finish.',
   },
   {
-    icon: '≋',
-    title: 'AI summaries, without distortion',
-    description:
-      'Concise, AI-generated summaries of authentic government updates, without sensationalism or editorial bias. The information you need, easy to understand.',
+    label: 'AI Summaries',
+    title: 'Clarity without the noise.',
+    description: 'Neutral, concise summaries that keep the important context.',
   },
   {
-    icon: '◌',
-    title: 'Find the right authority',
-    description:
-      'Not sure who to contact about a civic issue? ZAHAYY helps you identify the responsible government department and find the appropriate grievance channel.',
+    label: 'Personalization',
+    title: 'Your interests. Your news.',
+    description: 'Shaped by your topics, city, hometown and feedback.',
+  },
+  {
+    label: 'Source Transparency',
+    title: 'Always traceable.',
+    description: 'Read the summary. Open the original source.',
   },
 ];
