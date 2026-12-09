@@ -33,6 +33,9 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${newsreader.variable} ${hankenGrotesk.variable}`}>
+      <head>
+        <meta name="business-profile-verification" content="_XasY7PRdQNKuhV8pp9D2zB5b_rK_PucNp_u8j1LVss"></meta>
+      </head>
       <body>{children}</body>
     </html>
   );
