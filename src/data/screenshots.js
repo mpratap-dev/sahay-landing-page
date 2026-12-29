@@ -23,7 +23,7 @@ export const SCREENSHOTS = [
     id: 'detail',
     tab: 'Article Detail',
     type: 'phone',
-    image: '/detail.webp',
+    image: '/screens/detail-view.webp',
     alt: 'ZAHAYY article detail screen with summary, key updates, and original article link',
     title: 'Every story leads to its source.',
     subtitle: 'A short summary, key updates, and the original article one tap away.',
