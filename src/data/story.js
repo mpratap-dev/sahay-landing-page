@@ -1,6 +1,6 @@
 // Single constant controlling inner padding between the phone edge and every app screenshot.
 // Set e.g. '4%' or '5.5% 4% 3.4%' to add padding on all screens.
-export const DEFAULT_SCREEN_PADDING = '0px';
+const DEFAULT_SCREEN_PADDING = '0px';
 
 export const STORY_CHAPTERS = [
   {

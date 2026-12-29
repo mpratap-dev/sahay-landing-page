@@ -41,19 +41,6 @@ a {
   padding: 0 var(--pad);
 }
 
-.sec {
-  padding: var(--section-gap) 0;
-}
-
-.rv {
-  opacity: 0;
-  transition: opacity 0.6s ease;
-}
-
-.rv.in {
-  opacity: 1;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -64,9 +51,5 @@ a {
   *::after {
     transition: none !important;
     animation: none !important;
-  }
-
-  .rv {
-    opacity: 1;
   }
 }
