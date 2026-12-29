@@ -1,16 +1,30 @@
 export const SOURCES = [
   {
     name: 'Press Information Bureau',
+    displayName: 'Press\u00A0Information\nBureau',
     logo: '/sources/pib.png',
     logoWidth: 256,
     logoHeight: 256,
+    logoStyle: 'circle',
     description: 'Official government releases',
   },
   {
+    name: 'India Meteorological Department',
+    displayName: 'India\u00A0Meteorological\nDepartment',
+    logo: '/sources/imd.png',
+    logoWidth: 243,
+    logoHeight: 425,
+    logoStyle: 'tall',
+    description: 'Weather alerts and forecasts',
+  },
+  {
     name: 'The Hindu',
-    logo: '/sources/thehindu.png',
-    logoWidth: 256,
-    logoHeight: 256,
+    logo: '/sources/thehindu-crest.png',
+    logoWidth: 204,
+    logoHeight: 68,
+    wordmark: '/sources/thehindu-wordmark.svg',
+    logoStyle: 'stacked',
+    singleLine: true,
     description: 'National, cities, science, economy',
   },
   {
@@ -18,6 +32,8 @@ export const SOURCES = [
     logo: '/sources/business-standard.webp',
     logoWidth: 390,
     logoHeight: 48,
-    description: 'Markets, startups, defence, finance',
+    logoStyle: 'wide',
+    singleLine: true,
+    description: 'Markets, startups, finance',
   },
 ];

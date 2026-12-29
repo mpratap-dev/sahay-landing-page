@@ -765,37 +765,70 @@ export function ZahayyStoryExperience() {
       {/* TRUSTED SOURCES */}
       <section id="sources" className={styles.sourcesSection}>
         <div className={styles.container}>
-          <div className={styles.centerHead}>
-            <span className={styles.eyebrow}>
-              <span className={styles.eyebrowDot} />
-              TRUSTED REPORTING
-            </span>
-            <h2 className={styles.sectionTitle}>Grounded in sources you know.</h2>
-            <p className={styles.sectionLead}>
-              Summaries stay concise and neutral, always linking straight back to the original reporting.
-            </p>
-          </div>
+          <div className={styles.sourcesSplit}>
+            <div className={styles.sourcesIntro}>
+              <span className={styles.eyebrow}>
+                <span className={styles.eyebrowDot} />
+                TRUSTED SOURCES
+              </span>
+              <h2 className={styles.sourcesTitle}>
+                Information backed
+                <br />
+                by credible sources.
+              </h2>
+              <p className={styles.sourcesLead}>
+                Every story is summarised objectively, with a direct link to its original reporting.
+              </p>
+            </div>
 
-          <div className={styles.sourcesGrid}>
-            {SOURCES.map((source) => (
-              <div key={source.name} className={styles.sourceCard}>
-                <div className={styles.sourceLogoPlate}>
-                  <img
-                    src={source.logo}
-                    alt={source.name}
-                    width={source.logoWidth}
-                    height={source.logoHeight}
-                    className={
-                      source.logoWidth / source.logoHeight > 3
-                        ? styles.sourceLogoWide
-                        : styles.sourceLogoSquare
-                    }
-                  />
+            <div className={styles.sourcesGrid}>
+              {SOURCES.map((source) => (
+                <div key={source.name} className={styles.sourceItem}>
+                  <div className={styles.sourceLogoWrap}>
+                    {source.logoStyle === 'stacked' ? (
+                      <div className={styles.sourceLogoStacked}>
+                        <img
+                          src={source.logo}
+                          alt=""
+                          width={source.logoWidth}
+                          height={source.logoHeight}
+                          className={styles.sourceCrest}
+                        />
+                        <img
+                          src={source.wordmark}
+                          alt={source.name}
+                          className={styles.sourceWordmark}
+                        />
+                      </div>
+                    ) : source.logoStyle === 'wide' ? (
+                      <span className={styles.sourceBsWordmark} aria-hidden="true">
+                        Business
+                        <br />
+                        Standard
+                      </span>
+                    ) : (
+                      <img
+                        src={source.logo}
+                        alt={source.name}
+                        width={source.logoWidth}
+                        height={source.logoHeight}
+                        className={
+                          source.logoStyle === 'tall'
+                            ? styles.sourceLogoTall
+                            : styles.sourceLogoCircle
+                        }
+                      />
+                    )}
+                  </div>
+                  <div className={styles.sourceMeta}>
+                    <h3 className={source.singleLine ? styles.sourceNameSingle : styles.sourceName}>
+                      {source.displayName || source.name}
+                    </h3>
+                    <p>{source.description}</p>
+                  </div>
                 </div>
-                <h3>{source.name}</h3>
-                <p>{source.description}</p>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </section>

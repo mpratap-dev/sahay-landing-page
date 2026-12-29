@@ -7,7 +7,7 @@ export const FAQS = [
   {
     question: 'Where does ZAHAYY get its news?',
     answer:
-      'ZAHAYY curates news from PIB, The Hindu, and Business Standard. Every summary links directly to the original article so you can always verify the source.',
+      'ZAHAYY curates news and alerts from PIB, IMD, The Hindu, and Business Standard. Every summary links directly to the original source so you can always verify it.',
   },
   {
     question: 'How do Morning and Evening Briefs work?',

@@ -982,7 +982,37 @@
   position: relative;
   z-index: 8;
   scroll-margin-top: 68px;
-  padding: clamp(64px, 8vw, 110px) 0;
+  padding: clamp(72px, 8vw, 112px) 0;
+}
+
+.sourcesSplit {
+  display: grid;
+  grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: clamp(24px, 3vw, 44px);
+}
+
+.sourcesIntro {
+  text-align: left;
+  padding-right: 4px;
+}
+
+.sourcesTitle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  font-size: clamp(30px, 3.1vw, 46px);
+  line-height: 1.08;
+  letter-spacing: -0.024em;
+  color: #f4f8ff;
+  margin: 14px 0 14px;
+}
+
+.sourcesLead {
+  max-width: 34ch;
+  margin: 0;
+  font-size: clamp(13.5px, 1.05vw, 15px);
+  line-height: 1.55;
+  color: rgba(210, 224, 248, 0.72);
 }
 
 .centerHead {
@@ -998,54 +1028,151 @@
 }
 
 .sourcesGrid {
+  position: relative;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding-left: clamp(20px, 2.6vw, 40px);
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
 }
 
-.sourceCard {
-  padding: 28px 24px;
-  border-radius: 22px;
-  background: rgba(11, 20, 38, 0.64);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  text-align: center;
+.sourceItem {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  align-items: center;
+  gap: 0 16px;
+  padding: 26px 14px 26px 0;
 }
 
-.sourceLogoPlate {
-  width: 100%;
-  height: 82px;
-  border-radius: 14px;
-  background: #ffffff;
+.sourceItem:nth-child(even) {
+  padding-left: 14px;
+  padding-right: 0;
+}
+
+.sourceItem:nth-child(n + 3) {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.sourceLogoWrap {
+  height: 72px;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 22px;
-  margin-bottom: 20px;
 }
 
-.sourceLogoSquare {
-  max-height: 56px;
-  width: auto;
+.sourceLogoCircle {
+  width: 64px;
+  height: 64px;
   object-fit: contain;
 }
 
-.sourceLogoWide {
-  max-height: 30px;
+.sourceLogoTall {
+  height: 72px;
   width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 1px rgba(255, 255, 255, 0.35));
+}
+
+.sourceLogoStacked {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 100%;
+}
+
+.sourceCrest {
+  width: 70px;
+  height: auto;
   object-fit: contain;
 }
 
-.sourceCard h3 {
+.sourceWordmark {
+  width: 76px;
+  height: auto;
+  object-fit: contain;
+}
+
+.sourceBsWordmark {
   font-family: var(--font-serif), Georgia, serif;
-  font-size: 22px;
+  font-size: 16.5px;
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+  color: #dc3535;
+  text-align: center;
+}
+
+.sourceMeta {
+  padding-left: 16px;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 64px;
+  min-width: 0;
+}
+
+.sourceName,
+.sourceNameSingle {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: clamp(15px, 1.18vw, 18.5px);
   font-weight: 400;
+  line-height: 1.24;
+  color: #f4f8ff;
   margin: 0 0 6px;
 }
 
-.sourceCard p {
-  font-size: 14.5px;
-  color: rgba(210, 224, 248, 0.68);
+.sourceName {
+  white-space: pre-line;
+}
+
+.sourceNameSingle {
+  white-space: nowrap;
+}
+
+.sourceMeta p {
+  font-size: clamp(12px, 0.92vw, 13.5px);
+  line-height: 1.42;
+  color: rgba(210, 224, 248, 0.7);
   margin: 0;
+}
+
+@media (max-width: 1120px) {
+  .sourcesSplit {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .sourcesIntro {
+    text-align: center;
+    padding-right: 0;
+  }
+
+  .sourcesTitle {
+    font-size: clamp(32px, 4.5vw, 44px);
+  }
+
+  .sourcesLead {
+    margin: 0 auto;
+    max-width: 48ch;
+  }
+
+  .sourcesGrid {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding-top: 12px;
+  }
+
+  .sourceName,
+  .sourceNameSingle {
+    font-size: clamp(17px, 2vw, 20px);
+  }
+
+  .sourceMeta p {
+    font-size: 13px;
+  }
 }
 
 /* FAQ */
@@ -1349,5 +1476,22 @@
 
   .sourcesGrid {
     grid-template-columns: 1fr;
+    padding-top: 0;
+  }
+
+  .sourceItem,
+  .sourceItem:nth-child(even) {
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 0 16px;
+    padding: 22px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .sourceItem:first-child {
+    border-top: 0;
+  }
+
+  .sourceMeta {
+    padding-left: 16px;
   }
 }
